@@ -8,12 +8,12 @@
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "./aljabri-logo-red-192.png",
+      "src": "./aljabri-logo-modern-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "./aljabri-logo-red-512.png",
+      "src": "./aljabri-logo-modern-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
